@@ -1,0 +1,49 @@
+# Rust build output
+/target/
+**/target/
+
+# Compiled kernel and boot images
+*.elf
+*.bin
+*.img
+*.iso
+*.efi
+*.uefi
+*.raw
+*.qcow2
+*.vdi
+*.vmdk
+
+# Debug symbols, dumps and logs
+*.pdb
+*.dSYM/
+*.core
+core
+*.dump
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# Emulator state and snapshots
+*.sav
+*.snapshot
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment settings
+.env
+.env.*
+!.env.example
